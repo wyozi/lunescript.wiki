@@ -1,7 +1,5 @@
 ```
-	chunk ::= {stat [`;´]} [laststat [`;´]]
-
-	block ::= chunk
+	block ::= {stat [`;´]} [laststat [`;´]]
 
 	stat ::=  varlist `=´ explist | 
 		 functioncall | 
